@@ -1,0 +1,18 @@
+# Mensajes en formato MiniMessage: https://docs.advntr.dev/minimessage/format.html
+# Marcadores disponibles: <jugador> y <remitente>
+
+bienvenida:
+  activada: true
+  mensaje: "<gold>¡Bienvenido a VirtualPlanet, <yellow><jugador></yellow>!</gold>"
+  # Mensaje distinto la primera vez que alguien entra al servidor
+  primera-vez: "<green>✦ <yellow><jugador></yellow> se ha unido por primera vez. ¡Saludadle!</green>"
+
+saludo:
+  # Segundos de espera entre usos de /hola para evitar spam
+  espera-segundos: 10
+  al-destinatario: "<aqua><remitente> te manda un saludo 👋</aqua>"
+  al-remitente: "<gray>Has saludado a <white><jugador></white>.</gray>"
+  en-espera: "<red>Espera <white><segundos></white> s antes de volver a saludar.</red>"
+  a-si-mismo: "<red>No puedes saludarte a ti mismo.</red>"
+
+recargado: "<green>Configuración recargada.</green>"

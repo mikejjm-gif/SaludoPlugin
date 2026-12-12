@@ -1,0 +1,14 @@
+name: SaludoPlugin
+version: '${version}'
+main: com.michaeldelgado.saludo.SaludoPlugin
+api-version: '26.3'
+description: Mensajes de bienvenida configurables y el comando /hola.
+author: Michael Delgado
+
+permissions:
+  saludo.usar:
+    description: Permite usar /hola <jugador>
+    default: true
+  saludo.admin:
+    description: Permite usar /hola recargar
+    default: op
